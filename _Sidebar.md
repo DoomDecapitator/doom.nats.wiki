@@ -14,4 +14,4 @@
 
 - [下载（Releases）](https://github.com/DoomDecapitator/doom.nats/releases)
 - [仓库 README](https://github.com/DoomDecapitator/doom.nats)
-- [开发仓库 doom.nats-dev](https://github.com/DoomDecapitator/doom.nats-dev)
+- 私有开发仓库（不对外）
